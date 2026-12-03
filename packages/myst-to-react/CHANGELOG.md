@@ -1,5 +1,13 @@
 # myst-to-react
 
+## 2.2.0
+
+### Patch Changes
+
+- Updated dependencies [f16be6b]
+  - @myst-theme/common@2.2.0
+  - @myst-theme/providers@2.2.0
+
 ## 2.1.1
 
 ### Patch Changes
